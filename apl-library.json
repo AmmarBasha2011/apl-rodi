@@ -3,7 +3,7 @@
  "package": "rodi",
  "version": "1.0.0",
  "title": "مكتبة rodi للغة APL",
- "description": "مكتبة rodi للغة APL. كلمات عربية للغة APL تلف حزمة rodi.",
+ "description": "حقن الاعتماديات في بايثون بأسماء عربية: النطاقات والمزوّدون.",
  "entry": "rodi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
